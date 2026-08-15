@@ -16,6 +16,13 @@ struct Ai_Photo_Creator_GridApp: App {
         WindowGroup {
             ContentView()
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
+                .onAppear {
+                    HapticEngine.prepare()
+                    AdMobManager.shared.initializeSDK()
+                    Task {
+                        await SupabaseManager.shared.fetchCatalogData()
+                    }
+                }
         }
     }
 }

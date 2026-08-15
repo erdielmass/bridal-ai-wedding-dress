@@ -6,13 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AE8BB8773029415C0043B939 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB8763029415C0043B939 /* GoogleMobileAds */; };
+		AE8BB87A3029417D0043B939 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB8793029417D0043B939 /* RevenueCat */; };
+		AE8BB87F302943210043B939 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB87E302943210043B939 /* Auth */; };
+		AE8BB881302943210043B939 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB880302943210043B939 /* Functions */; };
+		AE8BB883302943210043B939 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB882302943210043B939 /* Storage */; };
+		AE8BB885302943210043B939 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = AE8BB884302943210043B939 /* Supabase */; };
+		AEA9A6C5302C5ABB004CD13E /* ReplicateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEA9A6C4302C5ABB004CD13E /* ReplicateManager.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		AEA9A6C4302C5ABB004CD13E /* ReplicateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplicateManager.swift; sourceTree = "<group>"; };
 		AEF9EF3F3014E54400F64CF8 /* Ai Photo Creator Grid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ai Photo Creator Grid.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AEE51015302A2E2B001A927F /* Exceptions for "Ai Photo Creator Grid" folder in "Ai Photo Creator Grid" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AEF9EF3E3014E54400F64CF8 /* Ai Photo Creator Grid */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AEF9EF413014E54400F64CF8 /* Ai Photo Creator Grid */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AEE51015302A2E2B001A927F /* Exceptions for "Ai Photo Creator Grid" folder in "Ai Photo Creator Grid" target */,
+			);
 			path = "Ai Photo Creator Grid";
 			sourceTree = "<group>";
 		};
@@ -23,6 +47,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AE8BB87A3029417D0043B939 /* RevenueCat in Frameworks */,
+				AE8BB8773029415C0043B939 /* GoogleMobileAds in Frameworks */,
+				AE8BB885302943210043B939 /* Supabase in Frameworks */,
+				AE8BB881302943210043B939 /* Functions in Frameworks */,
+				AE8BB883302943210043B939 /* Storage in Frameworks */,
+				AE8BB87F302943210043B939 /* Auth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -34,6 +64,7 @@
 			children = (
 				AEF9EF413014E54400F64CF8 /* Ai Photo Creator Grid */,
 				AEF9EF403014E54400F64CF8 /* Products */,
+				AEA9A6C4302C5ABB004CD13E /* ReplicateManager.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -65,6 +96,12 @@
 			);
 			name = "Ai Photo Creator Grid";
 			packageProductDependencies = (
+				AE8BB8763029415C0043B939 /* GoogleMobileAds */,
+				AE8BB8793029417D0043B939 /* RevenueCat */,
+				AE8BB87E302943210043B939 /* Auth */,
+				AE8BB880302943210043B939 /* Functions */,
+				AE8BB882302943210043B939 /* Storage */,
+				AE8BB884302943210043B939 /* Supabase */,
 			);
 			productName = "Ai Photo Creator Grid";
 			productReference = AEF9EF3F3014E54400F64CF8 /* Ai Photo Creator Grid.app */;
@@ -94,6 +131,11 @@
 			);
 			mainGroup = AEF9EF363014E54400F64CF8;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AE8BB8753029415C0043B939 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				AE8BB8783029417D0043B939 /* XCRemoteSwiftPackageReference "purchases-ios" */,
+				AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AEF9EF403014E54400F64CF8 /* Products */;
 			projectDirPath = "";
@@ -119,6 +161,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AEA9A6C5302C5ABB004CD13E /* ReplicateManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -253,23 +296,13 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_FILE = "Ai Photo Creator Grid/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.erdielmas.Ai-Photo-Creator-Grid";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.erdielmas.Bridal-AI--Wedding-Dress";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -297,23 +330,13 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_FILE = "Ai Photo Creator Grid/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.4;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.erdielmas.Ai-Photo-Creator-Grid";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.erdielmas.Bridal-AI--Wedding-Dress";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -351,6 +374,66 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AE8BB8753029415C0043B939 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.7.0;
+			};
+		};
+		AE8BB8783029417D0043B939 /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.83.1;
+			};
+		};
+		AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AE8BB8763029415C0043B939 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB8753029415C0043B939 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		AE8BB8793029417D0043B939 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB8783029417D0043B939 /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+		AE8BB87E302943210043B939 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		AE8BB880302943210043B939 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		AE8BB882302943210043B939 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		AE8BB884302943210043B939 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE8BB87D302943210043B939 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AEF9EF373014E54400F64CF8 /* Project object */;
 }
